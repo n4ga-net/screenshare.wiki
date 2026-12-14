@@ -20,7 +20,7 @@ docker run -d --name screenshare --network screenshare --restart unless-stopped 
   -v "$PWD/secrets:/run/secrets:ro" \
   -v "$PWD/data:/data" \
   -p 8080:8080 -p 127.0.0.1:8081:8081 \
-  ghcr.io/n4ga-net/screenshare:0.6.0
+  ghcr.io/n4ga-net/screenshare:0.7.0
 ```
 
 Check it:

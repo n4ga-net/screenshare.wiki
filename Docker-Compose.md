@@ -1,4 +1,4 @@
-The app and LiveKit in one Compose project. Tested with screenshare 0.6.0
+The app and LiveKit in one Compose project. Tested with screenshare 0.7.0
 and LiveKit 1.14.0.
 
 ## 1. Make the files
@@ -52,7 +52,7 @@ LiveKit container runs as root and can still read it).
 ```yaml
 services:
   screenshare:
-    image: ghcr.io/n4ga-net/screenshare:0.6.0
+    image: ghcr.io/n4ga-net/screenshare:0.7.0
     restart: unless-stopped
     read_only: true
     cap_drop: [ALL]
